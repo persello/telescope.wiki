@@ -1,15 +1,13 @@
 # Types
 
-  - [FileFormatPolicy](./FileFormatPolicy):
-    A policy for choosing the best file format when storing images in the file cache.
+  - [FileFormatPolicy](./FileFormatPolicy)
   - [RemoteImageError](./RemoteImageError)
   - [RemoteImage](./RemoteImage)
   - [TImage](./TImage)
 
 # Protocols
 
-  - [Cache](./Cache):
-    A protocol for defining a caching system of remote images.
+  - [Cache](./Cache)
 
 # Global Typealiases
 
