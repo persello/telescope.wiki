@@ -6,6 +6,36 @@ Represents an image that is loaded from a remote resource path.
 public class RemoteImage
 ```
 
+## Initializers
+
+### `init(imageURL:)`
+
+Initializes a new remote image from an `URL`.
+
+``` swift
+public init(imageURL url: URL)
+```
+
+#### Parameters
+
+  - url: The image URL.
+
+### `init?(stringURL:)`
+
+Initializes a new remote image with a `String` representation of the URL.
+
+``` swift
+public convenience init?(stringURL: String) throws
+```
+
+#### Parameters
+
+  - stringURL: The image URL in a `String` form.
+
+#### Throws
+
+`RemoteImageError.invalidURL` if the URL can't be parsed.
+
 ## Properties
 
 ### `cache`

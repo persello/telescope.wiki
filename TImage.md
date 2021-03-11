@@ -33,3 +33,11 @@ The content and behavior of the view.
 ``` swift
 var body: some View
 ```
+
+## Methods
+
+### `resizable()`
+
+``` swift
+public func resizable() -> TImage
+```
