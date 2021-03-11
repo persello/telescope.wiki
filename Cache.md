@@ -8,17 +8,18 @@ public protocol Cache
 
 ## Requirements
 
-### get(\_:​)
+### get(\_:​completion:​)
 
 Get the `UIImage` of this `URL` from the fastest source.
 
 ``` swift
-func get(_ imageURL: URL) throws -> UIImage
+func get(_ imageURL: URL, completion: @escaping (UIImage) -> Void) throws
 ```
 
 #### Parameters
 
   - imageURL: The `URL` object to lookup.
+  - completion: Completion handler.
 
 ### get(\_:​with:​)
 

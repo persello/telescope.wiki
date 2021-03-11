@@ -56,6 +56,8 @@ Preloads the image right now.
 public func preload() throws -> RemoteImage
 ```
 
+> 
+
 #### Throws
 
 Errors coming from the caching system. Depends on the system chosen.
@@ -64,18 +66,18 @@ Errors coming from the caching system. Depends on the system chosen.
 
 This `RemoteImage` instance, but preloaded.
 
-### `image()`
+### `image(completion:)`
 
 Returns the enclosed image, getting it from the nearest source.
 
 ``` swift
-public func image() throws -> UIImage?
+public func image(completion: @escaping (UIImage?) -> Void) throws
 ```
+
+#### Parameters
+
+  - completion: Completion handler.
 
 #### Throws
 
 Errors coming from the caching system. Depends on the system chosen.
-
-#### Returns
-
-An optional image.
