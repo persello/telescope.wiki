@@ -38,6 +38,28 @@ var body: some View
 
 ### `resizable()`
 
+Makes the current image resizable.
+
 ``` swift
 public func resizable() -> TImage
 ```
+
+#### Returns
+
+A resizable `TImage`.
+
+### `placeholder(_:)`
+
+Adds an error placeholder view.
+
+``` swift
+public func placeholder<Placeholder: View>(_ placeholder: @escaping () -> Placeholder) -> TImage
+```
+
+#### Parameters
+
+  - placeholder: The placeholder view.
+
+#### Returns
+
+A `TImage` with the specified placeholder.
