@@ -82,14 +82,14 @@ func refreshAll() throws
 Saves an edited version of an image with the specified tag.
 
 ``` swift
-func edit(_ imageURL: URL, new image: UIImage, saveWith tag: String) throws
+func edit(_ imageURL: URL, new image: UIImage, saveWith tag: String?) throws
 ```
 
 #### Parameters
 
   - imageURL: The original image's URL.
   - image: The edited image.
-  - tag: The tag to use for saving the edited image.
+  - tag: The tag to use for saving the edited image. `nil` for original.
 
 ### refreshTime
 

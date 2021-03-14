@@ -36,6 +36,32 @@ var body: some View
 
 ## Methods
 
+### `scaledToFit()`
+
+Makes the `TImage` fit into its parent. Default behaviour is fill.
+
+``` swift
+public func scaledToFit() -> TImage
+```
+
+#### Returns
+
+A new fitted `TImage`.
+
+### `hideProgressView()`
+
+Hides the progress view while loading.
+
+``` swift
+public func hideProgressView() -> TImage
+```
+
+> 
+
+#### Returns
+
+A `TImage` without `ProgressView`
+
 ### `resizable()`
 
 Makes the current image resizable.

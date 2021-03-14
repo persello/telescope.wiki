@@ -81,3 +81,19 @@ public func image(completion: @escaping (UIImage?) -> Void) throws
 #### Throws
 
 Errors coming from the caching system. Depends on the system chosen.
+
+### `editOriginal(newImage:)`
+
+Edits the original image
+
+``` swift
+public func editOriginal(newImage: UIImage) throws
+```
+
+#### Parameters
+
+  - newImage: The edited image.
+
+#### Throws
+
+Errors coming from the caching system. Depends on the system chosen.
