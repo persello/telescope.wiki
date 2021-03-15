@@ -74,9 +74,14 @@ Returns the enclosed image, getting it from the nearest source.
 public func image(completion: @escaping (UIImage?) -> Void) throws
 ```
 
+> 
+
+> 
+
 #### Parameters
 
   - completion: Completion handler.
+  - withSize: The desired size of the image after scaling. The image will be cached with this size. If `nil`, no scaling will happen.
 
 #### Throws
 

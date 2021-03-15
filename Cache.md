@@ -13,7 +13,7 @@ public protocol Cache
 Get the `UIImage` of this `URL` from the fastest source.
 
 ``` swift
-func get(_ imageURL: URL, completion: @escaping (UIImage) -> Void) throws
+func get(_ imageURL: URL, completion: @escaping (UIImage?, Error?) -> Void)
 ```
 
 #### Parameters
