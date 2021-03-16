@@ -66,12 +66,12 @@ Errors coming from the caching system. Depends on the system chosen.
 
 This `RemoteImage` instance, but preloaded.
 
-### `image(completion:)`
+### `image(withSize:completion:)`
 
 Returns the enclosed image, getting it from the nearest source.
 
 ``` swift
-public func image(completion: @escaping (UIImage?) -> Void) throws
+public func image(withSize: CGSize? = nil, completion: @escaping (UIImage?) -> Void) throws
 ```
 
 > 
