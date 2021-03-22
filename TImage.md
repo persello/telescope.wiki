@@ -3,12 +3,12 @@
 A remote image in the form of a SwiftUI `View`.
 
 ``` swift
-@available(iOS 14.0, macOS 11, tvOS 14.0, *) public struct TImage: View
+@available(iOS 14.0, macOS 11, tvOS 14.0, *) public struct TImage: View, Equatable
 ```
 
 ## Inheritance
 
-`View`
+`Equatable`, `View`
 
 ## Initializers
 
@@ -35,6 +35,12 @@ var body: some View
 ```
 
 ## Methods
+
+### `==(lhs:rhs:)`
+
+``` swift
+public static func ==(lhs: TImage, rhs: TImage) -> Bool
+```
 
 ### `scaledToFit()`
 

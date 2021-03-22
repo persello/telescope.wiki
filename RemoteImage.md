@@ -6,6 +6,10 @@ Represents an image that is loaded from a remote resource path.
 public class RemoteImage
 ```
 
+## Inheritance
+
+`Equatable`
+
 ## Initializers
 
 ### `init(imageURL:)`
@@ -102,3 +106,9 @@ public func editOriginal(newImage: UIImage) throws
 #### Throws
 
 Errors coming from the caching system. Depends on the system chosen.
+
+### `==(lhs:rhs:)`
+
+``` swift
+public static func ==(lhs: RemoteImage, rhs: RemoteImage) -> Bool
+```
