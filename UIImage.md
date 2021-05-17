@@ -1,14 +1,21 @@
-# UIImage
+# Extensions on UIImage
 
-<dl>
-<dt><code>os(macOS)</code></dt>
-<dd>
+## Methods
 
-Alias for making `UIImage` multiplatform.
+### `isTransparent()`
+
+Tells whether an image has transparent parts or not.
 
 ``` swift
-public typealias UIImage = NSImage
+public func isTransparent() -> Bool 
 ```
 
-</dd>
-</dl>
+#### Returns
+
+Returns `true` if the image has an available alpha channel, `false` otherwise.
+
+### `scaleWith(newSize:)`
+
+``` swift
+public func scaleWith(newSize size: CGSize) -> UIImage? 
+```

@@ -3,7 +3,7 @@
 Represents an image that is loaded from a remote resource path.
 
 ``` swift
-public class RemoteImage
+public class RemoteImage 
 ```
 
 ## Inheritance
@@ -17,7 +17,7 @@ public class RemoteImage
 Initializes a new remote image from an `URL`.
 
 ``` swift
-public init(imageURL url: URL)
+public init(imageURL url: URL) 
 ```
 
 #### Parameters
@@ -29,7 +29,7 @@ public init(imageURL url: URL)
 Initializes a new remote image with a `String` representation of the URL.
 
 ``` swift
-public convenience init?(stringURL: String) throws
+public convenience init?(stringURL: String) throws 
 ```
 
 #### Parameters
@@ -47,7 +47,7 @@ public convenience init?(stringURL: String) throws
 The local caching system for this instance of `RemoteImage`.
 
 ``` swift
-var cache: Cache = TelescopeImageCache.shared
+public var cache: Cache = TelescopeImageCache.shared
 ```
 
 ## Methods
@@ -57,7 +57,7 @@ var cache: Cache = TelescopeImageCache.shared
 Preloads the image right now.
 
 ``` swift
-public func preload() throws -> RemoteImage
+public func preload() throws -> RemoteImage 
 ```
 
 > 
@@ -75,7 +75,7 @@ This `RemoteImage` instance, but preloaded.
 Returns the enclosed image, getting it from the nearest source.
 
 ``` swift
-public func image(withSize: CGSize? = nil, completion: @escaping (UIImage?) -> Void) throws
+public func image(withSize: CGSize? = nil, completion: @escaping (UIImage?) -> Void) throws 
 ```
 
 > 
@@ -96,7 +96,7 @@ Errors coming from the caching system. Depends on the system chosen.
 Edits the original image
 
 ``` swift
-public func editOriginal(newImage: UIImage) throws
+public func editOriginal(newImage: UIImage) throws 
 ```
 
 #### Parameters
@@ -107,8 +107,10 @@ public func editOriginal(newImage: UIImage) throws
 
 Errors coming from the caching system. Depends on the system chosen.
 
-### `==(lhs:rhs:)`
+## Operators
+
+### `==`
 
 ``` swift
-public static func ==(lhs: RemoteImage, rhs: RemoteImage) -> Bool
+public static func == (lhs: RemoteImage, rhs: RemoteImage) -> Bool 
 ```

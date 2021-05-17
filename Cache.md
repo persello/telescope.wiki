@@ -3,7 +3,7 @@
 A protocol for defining a caching system of remote images.
 
 ``` swift
-public protocol Cache
+public protocol Cache 
 ```
 
 ## Requirements
@@ -97,7 +97,7 @@ func edit(_ imageURL: URL, new image: UIImage, saveWith tag: String?) throws
 The refresh time interval after the images should be refetched from source.
 
 ``` swift
-var refreshTime: TimeInterval
+var refreshTime: TimeInterval 
 ```
 
 ### fileCacheFolder
@@ -105,7 +105,7 @@ var refreshTime: TimeInterval
 The folder to use for saving the images as cache files and other related files.
 
 ``` swift
-var fileCacheFolder: URL
+var fileCacheFolder: URL 
 ```
 
 ### fileFormatPolicy
@@ -113,5 +113,5 @@ var fileCacheFolder: URL
 The policy to use for choosing which format to use when saving an image to a file.
 
 ``` swift
-var fileFormatPolicy: FileFormatPolicy
+var fileFormatPolicy: FileFormatPolicy 
 ```

@@ -3,7 +3,7 @@
 A policy for choosing the best file format when storing images in the file cache.
 
 ``` swift
-public enum FileFormatPolicy
+public enum FileFormatPolicy 
 ```
 
 ## Enumeration Cases

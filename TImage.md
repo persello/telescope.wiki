@@ -3,7 +3,8 @@
 A remote image in the form of a SwiftUI `View`.
 
 ``` swift
-@available(iOS 14.0, macOS 11, tvOS 14.0, *) public struct TImage: View, Equatable
+@available(iOS 14.0, macOS 11, tvOS 14.0, *)
+public struct TImage: View, Equatable 
 ```
 
 ## Inheritance
@@ -17,7 +18,7 @@ A remote image in the form of a SwiftUI `View`.
 Creates a new instance of a Telescope `TImage`.
 
 ``` swift
-public init(_ remoteImage: RemoteImage?)
+public init(_ remoteImage: RemoteImage?) 
 ```
 
 #### Parameters
@@ -31,23 +32,17 @@ public init(_ remoteImage: RemoteImage?)
 The content and behavior of the view.
 
 ``` swift
-var body: some View
+public var body: some View 
 ```
 
 ## Methods
-
-### `==(lhs:rhs:)`
-
-``` swift
-public static func ==(lhs: TImage, rhs: TImage) -> Bool
-```
 
 ### `scaledToFit()`
 
 Makes the `TImage` fit into its parent. Default behaviour is fill.
 
 ``` swift
-public func scaledToFit() -> TImage
+public func scaledToFit() -> TImage 
 ```
 
 #### Returns
@@ -59,7 +54,7 @@ A new fitted `TImage`.
 Hides the progress view while loading.
 
 ``` swift
-public func hideProgressView() -> TImage
+public func hideProgressView() -> TImage 
 ```
 
 > 
@@ -73,7 +68,7 @@ A `TImage` without `ProgressView`
 Makes the current image resizable.
 
 ``` swift
-public func resizable() -> TImage
+public func resizable() -> TImage 
 ```
 
 #### Returns
@@ -85,7 +80,7 @@ A resizable `TImage`.
 Adds an error placeholder view.
 
 ``` swift
-public func placeholder<Placeholder: View>(_ placeholder: @escaping () -> Placeholder) -> TImage
+public func placeholder<Placeholder: View>(@ViewBuilder _ placeholder: @escaping () -> Placeholder) -> TImage 
 ```
 
 #### Parameters
@@ -95,3 +90,11 @@ public func placeholder<Placeholder: View>(_ placeholder: @escaping () -> Placeh
 #### Returns
 
 A `TImage` with the specified placeholder.
+
+## Operators
+
+### `==`
+
+``` swift
+public static func == (lhs: TImage, rhs: TImage) -> Bool 
+```

@@ -21,3 +21,10 @@
   - [UIImage](./UIImage)
 
 </details>
+
+<details>
+<summary>Extensions</summary>
+
+  - [UIImage](./UIImage)
+
+</details>

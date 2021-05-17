@@ -3,7 +3,7 @@
 An enum containing all the package-related errors not coming from already-existing ones.
 
 ``` swift
-public enum RemoteImageError
+public enum RemoteImageError: Error 
 ```
 
 ## Inheritance
@@ -59,7 +59,7 @@ case unknown
 A localized message describing the reason for the failure.
 
 ``` swift
-var failureReason: String?
+public var failureReason: String? 
 ```
 
 ### `errorDescription`
@@ -67,7 +67,7 @@ var failureReason: String?
 A localized message describing what error occurred.
 
 ``` swift
-var errorDescription: String?
+public var errorDescription: String? 
 ```
 
 ### `recoverySuggestion`
@@ -75,5 +75,5 @@ var errorDescription: String?
 A localized message describing how one might recover from the failure.
 
 ``` swift
-var recoverySuggestion: String?
+public var recoverySuggestion: String? 
 ```
